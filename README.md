@@ -2,6 +2,13 @@
 
 Protótipo que lê a tabela de um fornecedor e gera uma planilha com produto, variação e preço, separando o que uma pessoa precisa conferir.
 
+## Material do case
+
+- [Apresentação](apresentacao/Apresentacao_Case_Tabelas_de_Preco.pdf)
+- [AS IS, TO BE e roteiro de discovery](apresentacao/AS_IS_TO_BE_e_Discovery.pdf)
+- [Planilha gerada, leitura local](saida/Case_IA_Tabela_de_Precos_Exemplo_local.xlsx)
+- [PDF de exemplo, fictício](entrada/Case_IA_Tabela_de_Precos_Exemplo.pdf)
+
 ## Duas formas de leitura
 
 | | Local (padrão) | Com IA (`--ia`) |
