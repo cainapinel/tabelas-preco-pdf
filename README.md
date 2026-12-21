@@ -4,6 +4,7 @@ Protótipo que lê a tabela de um fornecedor e gera uma planilha com produto, va
 
 ## Material do case
 
+- [Case completo em um só PDF](apresentacao/Case_Completo_Caina_Pinel.pdf): discovery, desenho da solução e estimativa de ganho
 - [Apresentação](apresentacao/Apresentacao_Case_Tabelas_de_Preco.pdf)
 - [AS IS, TO BE e roteiro de discovery](apresentacao/AS_IS_TO_BE_e_Discovery.pdf)
 - [Planilha gerada, leitura local](saida/Case_IA_Tabela_de_Precos_Exemplo_local.xlsx)
