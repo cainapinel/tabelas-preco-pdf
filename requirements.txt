@@ -1,0 +1,12 @@
+# Versão local (sem tokens)
+PyMuPDF>=1.28,<2
+openpyxl>=3.1,<4
+pydantic>=2.14,<3
+pyobjc-framework-Vision; sys_platform == "darwin"
+rapidocr-onnxruntime; sys_platform != "darwin"
+
+# Só para a opção --ia (paga)
+anthropic>=2.24,<3
+
+# Testes
+pytest>=9,<10

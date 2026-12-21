@@ -1,0 +1,15 @@
+# Ambiente e temporários
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+~$*
+
+# Chaves e credenciais: nunca enviar
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+secrets*
